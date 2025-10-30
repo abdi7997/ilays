@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Charity Donation Platform</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Charity Donation</h1>
+    <form id="donationForm">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="number" id="amount" placeholder="Donation Amount ($)" required>
+      <textarea id="message" placeholder="Leave a message (optional)"></textarea>
+      <button type="submit">Donate</button>
+    </form>
+    
+    <h2>Donation List</h2>
+    <ul id="donationList"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
